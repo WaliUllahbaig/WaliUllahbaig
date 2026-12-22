@@ -1,40 +1,79 @@
-![MasterHead](https://media.licdn.com/dms/image/C4D12AQESj72-s5gEKg/article-cover_image-shrink_720_1280/0/1626753867110?e=2147483647&v=beta&t=JOALVxWjySgR37iCdRMhNGmpCyYYDXlPdWk212JXdII)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Shah Wali Ullah Baig, Data Scientist and AI Engineer: computer vision, NLP and business automation">
+</picture>
 
-<h1 align="center">Hi 👋, I'm Shah Wali Ullah Baig</h1>
-<h3 align="center">A passionate Data Scientist and Machine Learning Engineer from Pakistan</h3>
+I'm a data scientist and AI engineer from Lahore, Pakistan. I build systems that read images and text, and I connect them to the everyday work of a business, so that a model ends up as a tool people use.
 
-<img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-shahwaliullahbaig-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/shahwaliullahbaig/)
+[![Email](https://img.shields.io/badge/Email-shahwalibaig39%40gmail.com-c9483a?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shahwalibaig39@gmail.com)
+[![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-Profile-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/22777981/shah-wali-ullah-baig)
 
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
+## Selected projects
 
-- 🔭 I’m currently working on **Detection Models**
+### Computer vision
 
-- 🌱 I’m currently learning **Satellite imagery analysis and modeling**
+| Project | What it does | Built with |
+|:--|:--|:--|
+| **[Cardiac MRI segmentation](https://github.com/WaliUllahbaig/Computer-Vision-and-Deep-Learning/tree/main/Medical%20image%20segmentation%20for%20cardiac%20analysis%20using%20UNet)** | Outlines the heart muscle in MRI scans with a U-Net. | TensorFlow, NiBabel |
+| **[Handwriting to text](https://github.com/WaliUllahbaig/Computer-Vision-and-Deep-Learning/tree/main/Handwritten%20image%20to%20text)** | Reads handwritten words from an image, with a small web app to try it. | Keras (CNN, BiLSTM, CTC), Flask |
+| **[Face recognition attendance](https://github.com/WaliUllahbaig/Computer-Vision-and-Deep-Learning/tree/main/Automatic%20Attendance%20System)** | Recognises people in a video and writes the attendance sheet. | OpenCV, face_recognition |
+| **[Age and gender prediction](https://github.com/WaliUllahbaig/Computer-Vision-and-Deep-Learning/tree/main/Gender%20and%20Age%20prediction)** | Predicts age and gender from a photo of a face, trained on UTKFace. | TensorFlow, Keras |
 
-- 👯 I’m looking to collaborate on **GAN Neural Network**
+### NLP and language models
 
-- 🤝 I’m looking for help with **GAN Neural Network**
+| Project | What it does | Built with |
+|:--|:--|:--|
+| **[Robust BERT fine-tuning](https://github.com/WaliUllahbaig/Robust_BERT_Fine-Tuning_under_Class_Imbalance)** | Recognises six emotions in text, with a class-weighted loss so that rare emotions count too. **93% accuracy and 0.89 macro-F1 on the test set.** | PyTorch, Hugging Face |
+| **[Codegen Agent](https://github.com/WaliUllahbaig/Codegen-Agent)** | A coding agent that runs on your own machine: it finds the relevant code in a project, writes new code, checks that it compiles, and repairs it when it doesn't. | Ollama, Qwen2.5-Coder, FAISS |
+| **[Clickbait detection](https://github.com/WaliUllahbaig/Machine-Learning-and-NLP/tree/main/Clickbait%20Detection%20A%20Machine%20Learning%20Approach)** | Tells clickbait headlines from real news. **0.93 F1 on 8,640 unseen headlines.** | scikit-learn, spaCy, NLTK |
 
-- 👨‍💻 All of my projects are available at [https://github.com/WaliUllahbaig](https://github.com/WaliUllahbaig)
+### Business automation and web apps
 
-- 💬 Ask me about **Machine Learning and Computer Vision**
+| Project | What it does | Built with |
+|:--|:--|:--|
+| **[PDF generation for n8n](https://github.com/WaliUllahbaig/pdf-generation-for-n8n)** | An API that turns HTML into PDF files, so an n8n workflow can produce invoices and reports by itself. | Flask, WeasyPrint, Docker |
+| **[StatusPlay](https://github.com/WaliUllahbaig/Status-Play-Web-App)** | One dashboard for sports groups to manage players, teams and court bookings. | Flask, JavaScript |
 
-- 📫 How to reach me **shahwalibaig39@gmail.com**
+## Tools I use
 
-- ⚡ Fun fact **I think I'm funny 😂**
+**Languages**<br>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-44546A?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-B07219?style=flat-square)
+![Scala](https://img.shields.io/badge/Scala-DC322F?style=flat-square&logo=scala&logoColor=white)
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/shahwaliullahbaig/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="shah wali ullah baig" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/22777981/shah-wali-ullah-baig" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="shah wali ullah baig" height="30" width="40" /></a>
-<a href="https://www.kaggle.com/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="shah wali ullah baig" height="30" width="40" /></a>
-<a href="https://www.facebook.com/m.shahwali.baig/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="shah wali ullah baig" height="30" width="40" /></a>
-<a href="https://www.instagram.com/i_am.wali/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="i_am.wali" height="30" width="40" /></a>
-</p>
+**Machine learning and vision**<br>
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://www.scala-lang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scala/scala-original.svg" alt="scala" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+**NLP and language models**<br>
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![spaCy](https://img.shields.io/badge/spaCy-09A3D5?style=flat-square&logo=spacy&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-222222?style=flat-square&logo=ollama&logoColor=white)
+![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat-square&logo=meta&logoColor=white)
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=waliullahbaig&show_icons=true&locale=en&layout=compact" alt="waliullahbaig" /></p>
+**Automation and deployment**<br>
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-3BABC3?style=flat-square&logo=flask&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Oracle](https://img.shields.io/badge/Oracle-C74634?style=flat-square)
+![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=waliullahbaig&show_icons=true&locale=en" alt="waliullahbaig" /></p>
+## Learn with me
+
+- **[Data Science Complete Course](https://github.com/WaliUllahbaig/Data-Science-Complete-Course)**: day-by-day notebooks with their datasets, from Python basics to machine learning written from scratch.
+- **[Data analysis in R](https://github.com/WaliUllahbaig/R)**: visualisation, text mining, topic modelling and statistical models on real datasets.
+
+## Get in touch
+
+Do you have images, documents or a repetitive process that a model could handle? Write to me at [shahwalibaig39@gmail.com](mailto:shahwalibaig39@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/shahwaliullahbaig/).
